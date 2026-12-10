@@ -2864,3 +2864,8 @@ its scale. Not started -- reporting first, per instructions.
 
 - **Method:** git-history cross-check only (nothing executed). `git diff a90e73d..HEAD -- "Synthetic data creation/Simulation/"` is empty: no file under `Simulation/` has changed since 2026-11-02 (commits since then only edit `results.md` and `README.md`), so there is no new diff to check for scope creep, silent failures, docstring drift or cross-file divergence beyond what the earlier passes covered.
 - **Result: no new findings; no code changed.** The open findings (`--max-steps` semantics, crashed trials dropped from the success denominator, silent skip of the reward-config guard for legacy checkpoints, prefix-match in `find_sidecar`, stale docstrings, latent 25ch timing) are unchanged and still stand.
+
+## Rigorous static code audit, seventeenth pass, 2026-12-10 (no code changed)
+
+- **Method:** git-history cross-check only (nothing executed). `git diff a90e73d..HEAD -- "Synthetic data creation/Simulation/"` is empty: no file under `Simulation/` has changed since 2026-11-02 (commits since then only edit `results.md` and `README.md`), so there is no new diff to check for scope creep, silent failures, docstring drift or cross-file divergence beyond what the earlier passes covered.
+- **Result: no new findings; no code changed.** The open findings (`--max-steps` semantics, crashed trials dropped from the success denominator, silent skip of the reward-config guard for legacy checkpoints, prefix-match in `find_sidecar`, stale docstrings, latent 25ch timing) are unchanged and still stand.
